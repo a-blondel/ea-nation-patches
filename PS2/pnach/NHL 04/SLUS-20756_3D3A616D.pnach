@@ -1,0 +1,8 @@
+[Domain override]
+author=EA Nation Hub
+description=Redirect the hardcoded lobby IP 159.153.229.230 to "51.254.141.170".
+patch=1,EE,205FA4B0,extended,322E3135
+patch=1,EE,205FA4B4,extended,312E3435
+patch=1,EE,205FA4B8,extended,312E3134
+patch=1,EE,105FA4BC,extended,00003037
+patch=1,EE,005FA4BE,extended,00000000
